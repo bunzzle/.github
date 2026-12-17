@@ -13,8 +13,6 @@ Thanks for helping. Bunzzle is small and young, so the rules are few.
 You need [Bun](https://bun.sh). Nothing else.
 
 ```sh
-git clone https://github.com/bunzzle/bunzzle
-cd bunzzle
 bun install
 bun run check
 ```
