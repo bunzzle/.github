@@ -1,5 +1,6 @@
-<p align="center"><img src="https://raw.githubusercontent.com/bunzzle/.github/main/profile/bunzzle.svg" width="96" alt="Bunzzle"></p>
-
-<h3 align="center">Email infrastructure you run yourself.</h3>
-
-
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bunzzle/.github/main/profile/rabbit-white.svg">
+    <img src="https://raw.githubusercontent.com/bunzzle/.github/main/profile/rabbit-black.svg" width="200" alt="Bunzzle">
+  </picture>
+</p>
